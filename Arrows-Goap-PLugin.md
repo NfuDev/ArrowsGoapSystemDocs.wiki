@@ -58,3 +58,14 @@ this asset holds the logics for the action what to do and how to do it , it has 
 <img width="840" height="480" alt="image" src="https://github.com/user-attachments/assets/ff628fef-35d9-46d3-b64f-ef7f367d3ed3" />
 
 each one of those is called in the proper time for you to put your logics here , same as the state tree states assets or the behavior tree tasks assets.
+
+# Brain Inspector 
+<img width="1101" height="806" alt="image" src="https://github.com/user-attachments/assets/0089feae-5911-4001-9e63-c206c95cad52" />
+
+this tool is used to debug the brain asset, it shows the self facts and the goals , the generated plans and the plans history 
+
+where the history will show you all plans the agent did and if they failed it will show logs about that , this log is passed from your actions when you call finish action if succeeded or failed you pass a message for the debugger to show on the action node for context.
+
+it also shows a graph of nodes showing how the plan is generated and what action satisfied what action and which world state and so on. more on this in the dedicated page for the brain inspector.
+
+also it has an offline planner to test cases you make by hand to see what the agent will do if that was a game case to spot places where the agent fails to make plans so you know what actions needed to account for this , we have this thing called common sense action which is meant to be a way to fix small states that are not true for a plan that is almost valid but that state is not true , then a common sense action is selected to do that , like equip a weapon is needed to fight the player , this action is common sense it doesn't require any world state this action will make sure if the agent has the weapon unequipped to equip it and so on.
