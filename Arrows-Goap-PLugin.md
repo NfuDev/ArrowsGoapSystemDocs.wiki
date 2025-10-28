@@ -25,9 +25,9 @@ this is the facts list for the example agent
 like the agent will calculate the not hungery goal by calculating the health maybe seeing if the health is below certain amount then it is considered hungery or even if the agent has a hunger stats , also you take in mind other goals too at this stage since so that it weight the options it has and choose wisely , let's say hungery is true but the health amount can let the agent to live for another 5 minutes and also the enemy is close (the player at this moment) at this case running from the player has higher priority, and so on.
 
 ***
-#Assets
+# Assets
 
-1- Goap Brain component : 
+## 1- Goap Brain component : 
 <img width="82" height="139" alt="image" src="https://github.com/user-attachments/assets/0925d334-2ed9-4b75-a206-1a1d5b3bec6f" />
 
 the brain asset holds the initial informations the agents knows and also contains the planning logics and stores the available actions that this agent can preform.
@@ -53,7 +53,7 @@ the brain asset holds the initial informations the agents knows and also contain
 
  d- action editor , this part here is a way to tweak the used actions assets in the available actions list directly from the brain so you don't have to jump between different assets while setting up the system.
 
-2- Action Asset : 
+## 2- Action Asset : 
 this asset holds the logics for the action what to do and how to do it , it has couple of events to use : 
 <img width="840" height="480" alt="image" src="https://github.com/user-attachments/assets/ff628fef-35d9-46d3-b64f-ef7f367d3ed3" />
 
