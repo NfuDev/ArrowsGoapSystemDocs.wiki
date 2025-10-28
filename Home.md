@@ -1,7 +1,7 @@
 # GOAP plugin for unreal engine
 A robust GOAP (goal-oriented action planner) plugin for unreal engine AI agents.
 
-_developed by nightfall16 & MD3D using c++._
+_developed by Nightfall16 & M3D-249 using c++._
 
 ## Note
 This GOAP planner is inspired by Jeff Orkin's writings at http://alumni.media.mit.edu/~jorkin/goap.html .
